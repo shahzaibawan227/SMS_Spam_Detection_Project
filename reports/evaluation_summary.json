@@ -1,0 +1,61 @@
+{
+  "project": "SMS Spam Detection \u2014 NLP and LLM Assignment",
+  "dataset_rows_raw": 5574,
+  "dataset_rows_after_deduplication": 5160,
+  "train_rows": 4128,
+  "test_rows": 1032,
+  "llm_evaluation_rows": 200,
+  "llm_evaluation_limit": 200,
+  "bert_embedding_rows": 1000,
+  "bert_embedding_dimension": 768,
+  "tokenizer_comparison": [
+    {
+      "tokenizer": "BPE",
+      "vocabulary_size": 3000,
+      "messages_evaluated": 500,
+      "average_tokens_per_message": 21.828,
+      "maximum_tokens_per_message": 152,
+      "unknown_token_rate_percent": 0.00916254352208173
+    },
+    {
+      "tokenizer": "WordPiece",
+      "vocabulary_size": 3000,
+      "messages_evaluated": 500,
+      "average_tokens_per_message": 23.194,
+      "maximum_tokens_per_message": 161,
+      "unknown_token_rate_percent": 0.0086229197206174
+    }
+  ],
+  "model_metrics": [
+    {
+      "model": "TF-IDF + Logistic Regression",
+      "accuracy": 0.9893410852713178,
+      "precision_spam": 0.9534883720930233,
+      "recall_spam": 0.9609375,
+      "f1_spam": 0.9571984435797666,
+      "balanced_accuracy": 0.9771501659292036,
+      "roc_auc": 0.9979518113938053,
+      "unparsed_rate": null
+    },
+    {
+      "model": "DistilBART zero-shot",
+      "accuracy": 0.785,
+      "precision_spam": 0.2857142857142857,
+      "recall_spam": 0.48,
+      "f1_spam": 0.3582089552238806,
+      "balanced_accuracy": 0.6542857142857144,
+      "roc_auc": 0.6516571428571428,
+      "unparsed_rate": null
+    },
+    {
+      "model": "FLAN-T5 few-shot",
+      "accuracy": 0.41,
+      "precision_spam": 0.1702127659574468,
+      "recall_spam": 0.96,
+      "f1_spam": 0.2891566265060241,
+      "balanced_accuracy": 0.6457142857142857,
+      "roc_auc": null,
+      "unparsed_rate": 0.0
+    }
+  ]
+}

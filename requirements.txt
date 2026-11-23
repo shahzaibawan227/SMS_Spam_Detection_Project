@@ -1,0 +1,28 @@
+# Core notebook and data science
+jupyter
+ipykernel
+notebook
+pandas
+numpy
+matplotlib
+scikit-learn
+joblib
+psutil
+
+# NLP and tokenization
+nltk
+tokenizers
+gensim
+
+# Transformer models
+transformers
+torch
+sentencepiece
+safetensors
+
+# API and testing
+fastapi
+uvicorn[standard]
+httpx
+pydantic
+pytest
